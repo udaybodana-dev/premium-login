@@ -17,6 +17,8 @@ body {
 }
 
 
+
+
 body::before,
 body::after {
     content: '';
@@ -239,4 +241,48 @@ body::after {
 .designer-copyright span {
     color: #3b82f6;
     font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 30px 15px;
+        height: auto;
+        min-height: 100vh;
+        overflow-x: hidden;
+        overflow-y: auto;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    body::before {
+        width: 300px;
+        height: 300px;
+        top: -100px;
+        left: -100px;
+        filter: blur(50px);
+    }
+
+    body::after {
+        display: none;
+    }
+
+    .glass-card {
+        padding: 35px 25px;
+        border-radius: 25px;
+        max-width: 100%;
+    }
+
+    .header h2 {
+        font-size: 1.8rem;
+    }
+
+    .designer-copyright {
+        position: static;
+        margin-top: 30px;
+        text-align: center;
+        width: 100%;
+        padding-bottom: 10px;
+        right: auto;
+        bottom: auto;
+    }
 }
