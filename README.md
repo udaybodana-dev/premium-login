@@ -2,6 +2,8 @@
 
 A modern, high-end login form featuring a frosted glass design, interactive elements, an animated background with shifting color blobs, and floating input labels.
 
+`Documentation Update (2026): Added live deployment link -`  https://udaybodana-dev.github.io/premium-login/
+
 ---
 
 ## ✨ Features
